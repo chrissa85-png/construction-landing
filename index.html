@@ -641,6 +641,45 @@
       }
     }
 
+    /* כפתור שיחה בטלגרם – מעל כפתור הנגישות */
+    .telegram-launcher {
+      position: fixed;
+      left: 20px;
+      bottom: 100px;
+      z-index: 101;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      max-width: calc(100vw - 40px);
+      padding: 10px 17px;
+      border: 2px solid #fff;
+      border-radius: 24px;
+      background: #176e9c;
+      color: #fff;
+      font-size: .875rem;
+      font-weight: 700;
+      text-align: center;
+      text-decoration: none;
+      box-shadow: 0 4px 16px #0003;
+    }
+
+    .telegram-launcher:hover,
+    .telegram-launcher:focus-visible {
+      background: #23486f;
+      color: #fff;
+    }
+
+    @media (max-width: 700px) {
+      .telegram-launcher {
+        left: 12px;
+        bottom: 87px;
+        padding: 9px 13px;
+        min-height: 44px;
+        max-width: calc(100vw - 24px);
+      }
+    }
+
   </style>
 </head>
 
@@ -934,6 +973,17 @@
     הצהרת נגישות
   </button>
 </footer>
+
+<!-- מעבר לשיחה עם הבוט של PlanQuant בטלגרם -->
+<a
+  class="telegram-launcher"
+  href="https://t.me/PlanQuantAI_bot"
+  target="_blank"
+  rel="noopener noreferrer"
+  aria-label="שיחה עם PlanQuant בטלגרם (נפתח בחלון חדש)"
+>
+  שיחה בטלגרם
+</a>
 
 <!-- ==================================
      כפתור נגישות
